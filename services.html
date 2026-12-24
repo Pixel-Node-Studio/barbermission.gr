@@ -9,10 +9,9 @@
   <meta property="og:description" content="Haircuts, fades, beard grooming and more at Barber Mission, Kaisariani, Athens.">
   <meta property="og:type" content="website">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23000%22/><text x=%2250%22 y=%2270%22 font-size=%2256%22 font-family=%22Arial%22 font-weight=%22bold%22 text-anchor=%22middle%22 fill=%22%23D4AF37%22>B</text></svg>">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://unpkg.com/feather-icons"></script>
-  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+  <script src="assets/vendor/feather-icons@4.29.2/dist/feather.min.js"></script>
+  <script src="assets/vendor/aos@2.3.4/dist/aos.js"></script>
+  <link href="assets/fonts/Montserrat-Poppins.css" rel="stylesheet">
   <style>
     html { scroll-behavior: smooth; }
     body {
@@ -42,6 +41,7 @@
       color: #D4AF37;
     }
   </style>
+  <link rel="stylesheet" href="assets/tailwind.css">
 </head>
 
 
@@ -82,7 +82,7 @@
 
   <!-- Hero -->
   <section class="relative h-[60vh] flex items-center justify-center text-center text-white overflow-hidden">
-    <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?q=80&w=1600" alt="Barber tools" 
+    <img src="assets/img/unsplash-1585747860715-2ba37e788b70-w1600.jpg" alt="Barber tools" 
          class="absolute inset-0 w-full h-full object-cover opacity-30">
     <div class="absolute inset-0 bg-black/70"></div>
     <div class="relative z-10 px-6">
@@ -185,7 +185,7 @@
       <div class="border-t border-[#D4AF37]/10 my-6"></div>
       <div class="flex flex-col md:flex-row justify-between items-center text-sm text-white/60 text-center md:text-left">
         <p class="mb-2 md:mb-0">Designed & Developed by <a href="https://www.pixelnodestudio.com" target="_blank" class="text-[#D4AF37] hover:underline">Pixel Node Studio</a></p>
-        <p>© 2025 <span class="text-[#D4AF37] font-semibold">BarberMission</span>. All Rights Reserved.</p>
+        <p>© <span data-year>2025</span> <span class="text-[#D4AF37] font-semibold">BarberMission</span>. All Rights Reserved.</p>
       </div>
     </div>
   </footer>
@@ -213,5 +213,6 @@
       }
     });
   </script>
+<script src="assets/consent.js" defer></script>
 </body>
 </html>

@@ -12,11 +12,10 @@
   <meta name="keywords" content="About Barber Mission, Barbershop Athens, Barber Kaisariani, Men's grooming Athens">
   <meta name="theme-color" content="#000000">
 
-  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Poppins:wght@400;700&display=swap" as="style">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://unpkg.com/feather-icons"></script>
-  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/Montserrat-Poppins.css" as="style">
+  <script src="assets/vendor/feather-icons@4.29.2/dist/feather.min.js"></script>
+  <script src="assets/vendor/aos@2.3.4/dist/aos.js"></script>
+  <link href="assets/fonts/Montserrat-Poppins.css" rel="stylesheet">
 
   <style>
     body {
@@ -47,6 +46,7 @@
     }
       section { overflow-x: clip; }
   </style>
+  <link rel="stylesheet" href="assets/tailwind.css">
 </head>
 
 <body class="bg-white text-black">
@@ -90,7 +90,7 @@
 
   <!-- Hero Section -->
   <section class="relative bg-black text-white text-center py-28 md:py-40 overflow-hidden">
-    <div class="absolute inset-0 bg-cover bg-center scale-105" style="background-image: url('https://images.unsplash.com/photo-1622286342621-4bd786c2447c?q=80&w=2000');"></div>
+    <div class="absolute inset-0 bg-cover bg-center scale-105" style="background-image: url('assets/img/unsplash-1622286342621-4bd786c2447c-w2000.jpg');"></div>
     <div class="absolute inset-0 bg-gradient-to-b from-black/80 via-black/60 to-black/90"></div>
     <div class="relative z-10 max-w-3xl mx-auto px-6" data-aos="fade-up">
       <h1 class="text-5xl md:text-7xl font-bold mb-6">About <span class="text-[#D4AF37]">BarberMission</span></h1>
@@ -126,7 +126,7 @@
     <!-- Single Image -->
     <div class="relative" data-aos="fade-left">
       <img 
-        src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?q=80&w=1400"
+        src="assets/img/unsplash-1622286342621-4bd786c2447c-w1400.jpg"
         alt="Barber Mission Interior"
         class="rounded-2xl shadow-2xl hover:scale-105 transition-transform duration-500">
       <div class="absolute -bottom-8 -right-8 w-2/3 h-2/3 bg-[#D4AF37]/10 rounded-2xl -z-10"></div>
@@ -212,7 +212,7 @@
           Designed & Developed by 
           <a href="https://www.pixelnodestudio.com" target="_blank" class="text-[#D4AF37] hover:underline">Pixel Node Studio</a>
         </p>
-        <p>© 2025 <span class="text-[#D4AF37] font-semibold">BarberMission</span>. All Rights Reserved.</p>
+        <p>© <span data-year>2025</span> <span class="text-[#D4AF37] font-semibold">BarberMission</span>. All Rights Reserved.</p>
       </div>
     </div>
   </footer>
@@ -245,5 +245,6 @@
       }
     });
   </script>
+<script src="assets/consent.js" defer></script>
 </body>
 </html>

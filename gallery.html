@@ -9,10 +9,9 @@
   <meta property="og:description" content="Photos of haircuts, fades and beard work from Barber Mission in Kaisariani, Athens.">
   <meta property="og:type" content="website">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23000%22/><text x=%2250%22 y=%2270%22 font-size=%2256%22 font-family=%22Arial%22 font-weight=%22bold%22 text-anchor=%22middle%22 fill=%22%23D4AF37%22>B</text></svg>">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://unpkg.com/feather-icons"></script>
-  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+  <script src="assets/vendor/feather-icons@4.29.2/dist/feather.min.js"></script>
+  <script src="assets/vendor/aos@2.3.4/dist/aos.js"></script>
+  <link href="assets/fonts/Montserrat-Poppins.css" rel="stylesheet">
   <style>
     body {
       font-family: 'Poppins', sans-serif;
@@ -56,6 +55,7 @@
       opacity: 1;
     }
   </style>
+  <link rel="stylesheet" href="assets/tailwind.css">
 </head>
 <body class="bg-black text-white">
 
@@ -114,22 +114,22 @@
 
       <div class="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
         <div class="gallery-item aspect-[4/3]" data-aos="zoom-in">
-          <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?q=80&w=800" alt="Haircut styling at BarberMission" class="gallery-img" loading="lazy">
+          <img src="assets/img/unsplash-1622286342621-4bd786c2447c-w800.jpg" alt="Haircut styling at BarberMission" class="gallery-img" loading="lazy">
         </div>
         <div class="gallery-item aspect-[4/3]" data-aos="zoom-in" data-aos-delay="100">
-          <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?q=80&w=800" alt="Precision fade haircut" class="gallery-img" loading="lazy">
+          <img src="assets/img/unsplash-1621605815971-fbc98d665033-w800.jpg" alt="Precision fade haircut" class="gallery-img" loading="lazy">
         </div>
         <div class="gallery-item aspect-[4/3]" data-aos="zoom-in" data-aos-delay="200">
-          <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?q=80&w=800" alt="Beard trim and grooming" class="gallery-img" loading="lazy">
+          <img src="assets/img/unsplash-1585747860715-2ba37e788b70-w800.jpg" alt="Beard trim and grooming" class="gallery-img" loading="lazy">
         </div>
         <div class="gallery-item aspect-[4/3]" data-aos="zoom-in" data-aos-delay="300">
-          <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?q=80&w=800" alt="Classic barber cut" class="gallery-img" loading="lazy">
+          <img src="assets/img/unsplash-1605497788044-5a32c7078486-w800.jpg" alt="Classic barber cut" class="gallery-img" loading="lazy">
         </div>
         <div class="gallery-item aspect-[4/3]" data-aos="zoom-in" data-aos-delay="400">
-          <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?q=80&w=800" alt="Modern men's hairstyle" class="gallery-img" loading="lazy">
+          <img src="assets/img/unsplash-1599351431202-1e0f0137899a-w800.jpg" alt="Modern men's hairstyle" class="gallery-img" loading="lazy">
         </div>
         <div class="gallery-item aspect-[4/3]" data-aos="zoom-in" data-aos-delay="500">
-          <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=800" alt="Sharp lineup and finishing touches" class="gallery-img" loading="lazy">
+          <img src="assets/img/unsplash-1503951914875-452162b0f3f1-w800.jpg" alt="Sharp lineup and finishing touches" class="gallery-img" loading="lazy">
         </div>
       </div>
 
@@ -206,7 +206,7 @@
         Designed & Developed by 
         <a href="https://www.pixelnodestudio.com" target="_blank" class="text-[#D4AF37] hover:underline">Pixel Node Studio</a>
       </p>
-      <p>© 2025 <span class="text-[#D4AF37] font-semibold">BarberMission</span>. All Rights Reserved.</p>
+      <p>© <span data-year>2025</span> <span class="text-[#D4AF37] font-semibold">BarberMission</span>. All Rights Reserved.</p>
     </div>
   </div>
 </footer>
@@ -234,5 +234,6 @@
       }
     });
   </script>
+<script src="assets/consent.js" defer></script>
 </body>
 </html>

@@ -11,10 +11,9 @@
   <meta name="description" content="Barber Mission — premium barbershop in Kaisariani, Athens. Specializing in modern cuts, beard grooming, and men’s style since 2021. Book your appointment online.">
   <meta name="keywords" content="Barber Kaisariani, Barber Mission, Barbershop Athens, Haircut Athens, Fade Barber, Beard Trim">
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://unpkg.com/feather-icons"></script>
-  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+  <script src="assets/vendor/feather-icons@4.29.2/dist/feather.min.js"></script>
+  <script src="assets/vendor/aos@2.3.4/dist/aos.js"></script>
+  <link href="assets/fonts/Montserrat-Poppins.css" rel="stylesheet">
 
   <style>
     html, body {
@@ -34,7 +33,7 @@
     }
 
     .hero-bg {
-      background-image: url('https://images.unsplash.com/photo-1621605815971-fbc98d665033?q=80&w=2000');
+      background-image: url('assets/img/unsplash-1621605815971-fbc98d665033-w2000.jpg');
       background-size: cover;
       background-position: center;
     }
@@ -72,6 +71,7 @@
       box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
     }
   </style>
+  <link rel="stylesheet" href="assets/tailwind.css">
 </head>
 
 <body class="text-black">
@@ -244,7 +244,7 @@
         Designed & Developed by 
         <a href="https://www.pixelnodestudio.com" target="_blank" class="text-[#D4AF37] hover:underline">Pixel Node Studio</a>
       </p>
-      <p>© 2025 <span class="text-[#D4AF37] font-semibold">BarberMission</span>. All Rights Reserved.</p>
+      <p>© <span data-year>2025</span> <span class="text-[#D4AF37] font-semibold">BarberMission</span>. All Rights Reserved.</p>
     </div>
   </div>
 </footer>
@@ -273,5 +273,6 @@
     });
   </script>
 
+<script src="assets/consent.js" defer></script>
 </body>
 </html>
